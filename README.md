@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm Thant Zin Oo</h1>
 <h3 align="center">Software Developer</h3>
-<p align="center"><strong>Full-stack Web · Flutter Mobile · Data Analytics · Workflow Automation</strong></p>
+<p align="center"><strong>Full-stack Web · .NET Backend · Flutter Mobile · Data Analytics · Workflow Automation</strong></p>
 
 <p align="center">
   I build practical software, analytics, and automation solutions for real business workflows.
@@ -27,7 +27,7 @@
 
 **Software Developer** · **Application Specialist** · **MSc Computer Science (in progress)**
 
-I build full-stack web apps, Flutter mobile apps, backend APIs, analytics, and workflow automation — mostly for real business use cases. I also study **web application security** (XSS, OWASP Top 10) in lab environments, which keeps my own code safer. Currently strengthening backend engineering with **Java Spring Boot** and **PostgreSQL**.
+I build full-stack web apps, Flutter mobile apps, backend APIs, analytics, and workflow automation — mostly for real business use cases. I also study **web application security** (XSS, OWASP Top 10) in lab environments, which keeps my own code safer. My recent projects use **C#**, **ASP.NET Core 10 (Razor Pages and Web API)**, **Entity Framework Core 10**, and **Microsoft SQL Server** for business applications and database-backed workflows. I am also strengthening backend engineering with **Java Spring Boot** and **PostgreSQL**.
 
 ---
 
@@ -40,9 +40,9 @@ I build full-stack web apps, Flutter mobile apps, backend APIs, analytics, and w
 
 | Capability | Experience | What I Work On |
 | --- | --- | --- |
-| **Full-stack Web Applications** | Project Experience | Responsive applications, dashboards, admin panels, POS interfaces, authentication, APIs, and business workflows using Next.js and React. |
+| **Full-stack Web Applications** | Project Experience | Responsive applications, dashboards, admin panels, POS interfaces, authentication, APIs, and business workflows using Next.js, React, and ASP.NET Core Razor Pages. |
 | **Flutter Mobile Applications** | Project Experience | Cross-platform interfaces, API integration, local persistence, state management, and business-focused mobile flows. |
-| **Backend APIs & Integrations** | Project Experience | REST APIs, authentication flows, business logic, Firebase, Supabase, Node.js, Express.js, and database integration. |
+| **Backend APIs & Integrations** | Project Experience | REST APIs, authentication, business logic, C#, ASP.NET Core Web API, EF Core, SQL Server, Node.js, Express.js, Firebase, Supabase, and database integration. |
 | **Data Analytics & Reporting** | Practical Experience | Data cleaning, SQL querying, Python preparation, Excel reporting, Tableau dashboards, and business-data exploration. |
 | **Workflow Automation** | Practical Experience | Scheduled n8n workflows, filtering, duplicate prevention, REST API automation, and structured Telegram notifications. |
 | **Production Applications & UAT** | Professional Experience | Issue investigation, reproduction, evidence collection, UAT support, vendor coordination, and production follow-through. |
@@ -68,6 +68,16 @@ I build full-stack web apps, Flutter mobile apps, backend APIs, analytics, and w
   <img src="https://img.shields.io/badge/Supabase-1a1b27?style=for-the-badge&logo=supabase&logoColor=3FCF8E" alt="Supabase" />
 </p>
 
+**Backend Engineering · .NET**
+
+<p>
+  <img src="https://img.shields.io/badge/C%23-1a1b27?style=for-the-badge&logo=dotnet&logoColor=9B6DFF" alt="C#" />
+  <img src="https://img.shields.io/badge/.NET_10-1a1b27?style=for-the-badge&logo=dotnet&logoColor=9B6DFF" alt=".NET 10" />
+  <img src="https://img.shields.io/badge/ASP.NET_Core_10-1a1b27?style=for-the-badge&logo=dotnet&logoColor=9B6DFF" alt="ASP.NET Core 10" />
+  <img src="https://img.shields.io/badge/EF_Core_10-1a1b27?style=for-the-badge&logo=dotnet&logoColor=9B6DFF" alt="Entity Framework Core 10" />
+  <img src="https://img.shields.io/badge/SQL_Server-1a1b27?style=for-the-badge&logo=microsoftsqlserver&logoColor=CC2927" alt="MS SQL Server" />
+</p>
+
 **Mobile**
 
 <p>
@@ -79,7 +89,6 @@ I build full-stack web apps, Flutter mobile apps, backend APIs, analytics, and w
 **Data & Analytics**
 
 <p>
-  <img src="https://img.shields.io/badge/SQL_Server-1a1b27?style=for-the-badge&logo=microsoftsqlserver&logoColor=CC2927" alt="MS SQL Server" />
   <img src="https://img.shields.io/badge/PostgreSQL-1a1b27?style=for-the-badge&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/Python-1a1b27?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
   <img src="https://img.shields.io/badge/Pandas-1a1b27?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
@@ -123,12 +132,13 @@ I build full-stack web apps, Flutter mobile apps, backend APIs, analytics, and w
 ## <img src="./assets/icons/projects.svg" width="22" height="22" alt="" /> Projects
 
 <details>
-<summary><img src="./assets/icons/projects.svg" width="17" height="17" alt="" /> <strong>Portfolio Case Studies</strong> — 7 projects across web, mobile, analytics & automation</summary>
+<summary><img src="./assets/icons/projects.svg" width="17" height="17" alt="" /> <strong>Portfolio Case Studies</strong> — 8 projects across web, mobile, analytics & automation</summary>
 
 <br />
 
 | Project | Category & Status | Technologies | Summary |
 | --- | --- | --- | --- |
+| [**Library Circulation Control System**](https://github.com/thantzinoo-dev/library-circulation-system) | Full-stack .NET Application · Public Repository | `C#`, `ASP.NET Core 10`, `Razor Pages`, `EF Core 10`, `SQL Server`, `Tailwind CSS v4` | Library management application with book and member administration, borrowing and returns, overdue fine calculation, self-service portal, and analytical reporting. |
 | [**Health-Mate**](https://github.com/thantzinoo-dev/Health-Mate) | Mobile Application · Public Repository | `Flutter`, `Dart`, `REST API`, `Firebase` | Health-assistance mobile application with authentication, API integrations, local application flows, and state-driven interfaces. |
 | **Hotel Administration System** | Web Application · Private Project | `React`, `JavaScript`, `Admin Panel`, `Business App` | Business administration application designed around structured hotel-operation workflows and responsive operational interfaces. |
 | [**React POS Application**](https://github.com/thantzinoo-dev/React-POS-App) | Web Application · Public Repository | `React`, `JavaScript`, `POS`, `Retail` | Responsive point-of-sale interface for product selection, cart interactions, forms, and retail sales workflows. |
